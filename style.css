@@ -1,0 +1,18 @@
+.table-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+body {
+  background-image: url("https://obmontessori.orangeapps.ph/landing/obmontessori/images/Las%20Pinas%20Facade.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.contact-box {
+    background: white;
+    border-radius: 10px;   
+    padding: 25px;
+    max-width: 450px; 
+}
